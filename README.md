@@ -1,33 +1,38 @@
-# todo-list-app
-
 # 📝 To-Do List App
 
 A modern and responsive To-Do List application built using **HTML, CSS, and JavaScript**.
 
 ---
 
-## 🚀 Features
+## 🚀 Live Demo
+👉 https://vppandey56.github.io/todo-list-app/
+
+---
+
+## ✨ Features
 
 - ➕ Add tasks (Button + Enter key)
-- ✏️ Edit tasks (Inline editing)
+- ✏️ Inline edit tasks (No popup)
 - ❌ Delete individual tasks
 - ✅ Mark tasks as completed
 - 🧹 Clear all tasks (with confirmation)
-- 💾 Data stored using Local Storage
-- 📱 Mobile-friendly responsive design
+- 💾 Persistent storage using Local Storage
+- 📱 Fully mobile-responsive UI
 - ⌨️ Keyboard support (Enter to save, Esc to cancel)
+- 📜 Scrollable task list for long content
 
 ---
 
 ## 🛠️ Tech Stack
 
-- HTML5
-- CSS3 (Flexbox + Responsive Design)
-- JavaScript (DOM + Local Storage)
+- HTML5  
+- CSS3 (Flexbox + Responsive Design)  
+- JavaScript (DOM Manipulation + Local Storage)  
 
 ---
 
 ## 📂 Project Structure
+
 ├── index.html
 ├── style.css
 └── script.js
@@ -38,6 +43,9 @@ A modern and responsive To-Do List application built using **HTML, CSS, and Java
 ## 🎯 How to Run
 
 1. Download or clone the repository
+
+git clone https://github.com/vppandey56/todo-list-app.git
+
 2. Open `index.html` in your browser
 
 ---
@@ -60,4 +68,5 @@ A modern and responsive To-Do List application built using **HTML, CSS, and Java
 
 ## 🙌 Author
 
-Ved Prakash Pandey
+**Ved Prakash Pandey**  
+GitHub: https://github.com/vppandey56
