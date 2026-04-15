@@ -217,3 +217,31 @@ li button {
     width: 100%;
   }
 }
+
+/* Dark mode styles */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .container {
+  background: #1e1e1e;
+}
+
+.dark input {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+.dark li {
+  background: #2a2a2a;
+}
+
+.dark li:hover {
+  background: #333;
+}
+
+.dark button {
+  background: #444;
+}

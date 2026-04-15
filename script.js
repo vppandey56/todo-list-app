@@ -148,5 +148,25 @@ function clearAllTasks() {
   }
 }
 
+// Load saved theme
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+  document.getElementById("themeBtn").textContent = "☀️ Light Mode";
+}
+
+// Toggle function
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+
+  const btn = document.getElementById("themeBtn");
+
+  if (document.body.classList.contains("dark")) {
+    localStorage.setItem("theme", "dark");
+    btn.textContent = "☀️ Light Mode";
+  } else {
+    localStorage.setItem("theme", "light");
+    btn.textContent = "🌙 Dark Mode";
+  }
+}
 // Initial render
 renderTasks();
