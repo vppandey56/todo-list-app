@@ -8,24 +8,30 @@
 <body>
 
   <div class="container">
-    <h1>To-Do List 📝</h1>
 
+    <!-- ✅ Header with Task Count -->
+    <div class="header">
+      <h1>To-Do List 📝</h1>
+      <span id="taskCount">0</span>
+    </div>
+
+    <!-- Input Section -->
     <div class="input-section">
       <input type="text" id="taskInput" placeholder="Enter task..." onkeydown="handleAdd(event)">
       <button onclick="addTask()">Add</button>
     </div>
 
-    <!-- for the clear all task by one click -->
-
+    <!-- Actions -->
     <div class="actions">
       <button onclick="clearAllTasks()" class="clear-btn">Clear All</button>
 
       <!-- Dark mode toggle -->
-<button onclick="toggleDarkMode()" id="themeBtn">🌙 Dark Mode</button>
-      
+      <button onclick="toggleDarkMode()" id="themeBtn">🌙 Dark Mode</button>
     </div>
 
+    <!-- Task List -->
     <ul id="taskList"></ul>
+
   </div>
 
   <script src="script.js"></script>
